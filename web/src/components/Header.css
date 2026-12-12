@@ -1,0 +1,121 @@
+ .site-header {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 26.25rem;
+  margin: 1.5rem auto;
+  padding: 1.25rem;
+  color: #f5f2e8;
+  font-family: "DM Sans", sans-serif;
+  background-color: #1d2523;
+  background-image: radial-gradient(#34403c 1px, transparent 1px);
+  background-size: 18px 18px;
+  border: 1px solid #35b8ee;
+  border-radius: 0.4rem;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.brand-logo {
+  width: 3.4rem;
+  height: 3.4rem;
+  object-fit: contain;
+  transform: rotate(-8deg);
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.brand-name {
+  font-family: "Fraunces", serif;
+  font-size: 1.75rem;
+  line-height: 1.1;
+}
+
+.brand-tagline {
+  color: #9ca8a3;
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.login-button,
+.menu-button {
+  height: 2.75rem;
+  color: inherit;
+  font: inherit;
+  border: 1px solid #39433f;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.login-button {
+  padding: 0 0.85rem;
+  background: transparent;
+}
+
+.menu-button {
+  width: 2.75rem;
+  background: #2b3531;
+}
+
+.login-button:hover,
+.menu-button:hover {
+  background-color: #35413d;
+}
+
+.login-button:focus-visible,
+.menu-button:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 3px;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+  margin-top: 1.25rem;
+}
+
+.main-nav a {
+  color: #9ca8a3;
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  color: #f5f2e8;
+}
+
+.main-nav a.active {
+  color: #f5f2e8;
+  text-decoration: underline wavy #facc15;
+  text-underline-offset: 6px;
+}
+
+/* small phones */
+@media (max-width: 420px) {
+  .site-header { padding: 1rem 0.75rem; }
+  .brand-logo { width: 2.6rem; height: 2.6rem; }
+  .brand-name { font-size: 1.4rem; }
+  .brand-tagline { font-size: 0.5rem; letter-spacing: 0.05em; }
+  .login-button { padding: 0 0.6rem; }
+}
