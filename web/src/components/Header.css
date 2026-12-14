@@ -24,6 +24,8 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
+  color: inherit;
+  text-decoration: none;
 }
 
 .brand-logo {
@@ -45,6 +47,7 @@
   line-height: 1.1;
 }
 
+
 .brand-tagline {
   color: #9ca8a3;
   font-size: 0.6rem;
@@ -57,8 +60,17 @@
   gap: 0.5rem;
 }
 
+.login-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 0.85rem;
+  text-decoration: none;
+}
 .login-button,
 .menu-button {
+  
   height: 2.75rem;
   color: inherit;
   font: inherit;
@@ -66,11 +78,6 @@
   border-radius: 0.75rem;
   cursor: pointer;
   white-space: nowrap;
-}
-
-.login-button {
-  padding: 0 0.85rem;
-  background: transparent;
 }
 
 .menu-button {
@@ -109,6 +116,22 @@
   color: #f5f2e8;
   text-decoration: underline wavy #facc15;
   text-underline-offset: 6px;
+}
+
+.profile-button {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  color: #1d2523;
+  background: #ffd84d;
+  border-radius: 50%;
+}
+
+.profile-button:focus-visible {
+  outline: 3px solid #f5f2e8;
+  outline-offset: 3px;
 }
 
 /* small phones */

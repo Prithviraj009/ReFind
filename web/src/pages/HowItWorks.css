@@ -1,0 +1,114 @@
+.how-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.how-head h1 {
+  margin: 0;
+  font: 400 1.75rem "Fraunces", serif;
+}
+
+.how-head span {
+  color: #7cc4ff;
+  font-family: "Fraunces", serif;
+  transform: rotate(-4deg);
+}
+
+.step-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step-card {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.9rem;
+  background: #252b2b;
+  border: 1px solid #39433f;
+  border-radius: 1rem;
+}
+
+.step-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: #1d2523;
+  border-radius: 0.6rem;
+  transform: rotate(-4deg);
+}
+
+.step-card h2,
+.step-card p {
+  margin: 0;
+}
+
+.step-label {
+  color: #9ca8a3;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.step-label span {
+  color: #ff7f6e;
+  font: 400 0.95rem "Fraunces", serif;
+}
+
+.step-card h2 {
+  font-size: 0.95rem;
+}
+
+.step-text {
+  color: #c5ccc8;
+  font-size: 0.8rem;
+}
+
+.cta {
+  position: relative;
+  margin-top: 1.5rem;
+  padding: 1.25rem 1rem;
+  color: #1d2523;
+  background: #ffd84d;
+  border-radius: 1.25rem;
+}
+
+.cta-stars {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+}
+
+.cta h2 {
+  margin: 0;
+  max-width: 85%;
+  font: 400 1.6rem/1.1 "Fraunces", serif;
+}
+
+.cta p {
+  font-size: 0.85rem;
+}
+
+.cta-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  color: #f5f2e8;
+  font-weight: 700;
+  text-decoration: none;
+  background: #1d2523;
+  border-radius: 0.6rem;
+}
+
+.cta small {
+  display: block;
+  margin-top: 0.6rem;
+  text-align: center;
+}

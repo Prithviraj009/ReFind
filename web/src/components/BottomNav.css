@@ -1,0 +1,52 @@
+.bottom-nav{
+    position: fixed;
+    bottom: 0.75rem;
+    left: 50%;
+    z-index: 10;
+    transform: translateX(-50%);
+
+    box-sizing: border-box;
+    width: calc(100% - 1rem);
+    max-width: 26.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    padding: 0.6rem 0.5rem;
+    
+    background: #252b2b;
+    border: 1px solid #4a5451;
+    border-radius: 1.25rem;
+}
+
+
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  color: #9ca8a3;
+  font-size: 0.7rem;
+  text-decoration: none;
+}
+.bottom-nav a.active {
+  color: #ffd84d;
+  font-weight: 700;
+}
+
+.bottom-nav .add-button {
+  justify-self: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  margin-top: -1.75rem; /* lifts it above the bar */
+  border-radius: 50%;
+  background: #ffd84d;
+  color: #1d2523;
+  border: 2px dashed #1d2523;
+  outline: 2px solid #ffd84d;
+}
+
+.bottom-nav a:focus-visible {
+  outline: 3px solid #f5f2e8;
+  outline-offset: 3px;
+}

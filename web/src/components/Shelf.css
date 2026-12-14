@@ -1,0 +1,83 @@
+.shelf {
+  margin-top: 1.25rem;
+  padding: 0.9rem;
+  background: #171e1c;
+  border: 1px solid #39433f;
+  border-radius: 1rem;
+}
+
+.shelf-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shelf-head h2 {
+  margin: 0;
+  color: #ff7f6e;
+  font: 400 1.05rem "Fraunces", serif;
+}
+
+.shelf-head a {
+  color: #9ca8a3;
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+
+.shelf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.shelf-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 4.25rem;
+  border: 2px solid;
+  border-radius: 0.75rem;
+  text-decoration: none;
+}
+
+.shelf-item span {
+  color: #f5f2e8;
+  font-size: 0.75rem;
+}
+
+.shelf-count {
+  border: 2px dashed #59655f;
+  gap: 0;
+}
+
+.shelf-search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding: 0.5rem;
+  border: 1px solid #39433f;
+  border-radius: 0.75rem;
+}
+
+.shelf-search input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  color: #f5f2e8;
+  font: inherit;
+}
+
+.shelf-search button {
+  padding: 0.35rem 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: #7ee2a0;
+  color: #1d2523;
+  font-weight: 700;
+  cursor: pointer;
+}

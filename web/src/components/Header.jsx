@@ -1,8 +1,9 @@
 import { Link, NavLink } from 'react-router-dom'
 import logo from '../assets/logo.png'
 import './Header.css'
-
+import { User } from 'lucide-react'
 const Header = () => {
+  const isLoggedIn = false
   return (
     <header className="site-header">
       <div className="header-top">
@@ -14,7 +15,12 @@ const Header = () => {
           </span>
         </Link>
 
-        <Link to="/login" className="login-button">Log in</Link>
+        {isLoggedIn ? (
+        <Link to="/profile" className="profile-button" aria-label="Your profile">
+          <User size={20} /> </Link> )
+           : 
+           (<Link to="/login" className="login-button">Log in</Link>)}
+
       </div>
 
       <nav className="main-nav" aria-label="Main navigation">

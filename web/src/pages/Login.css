@@ -1,0 +1,113 @@
+.login {
+  padding: 1.5rem 0;
+}
+
+.login a {
+  color: #ffd84d;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.login-card {
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+  border: 1px dashed #39433f;
+  border-radius: 1.5rem;
+  background: #171e1c;
+}
+
+.login-logo {
+  object-fit: contain;
+  transform: rotate(-8deg);
+}
+
+.login h1 {
+  margin: 1rem 0 0;
+  font: 400 2rem "Fraunces", serif;
+}
+
+.login h1 span {
+  color: #ffd84d;
+}
+
+.login-text {
+  color: #9ca8a3;
+  font-size: 0.875rem;
+}
+
+.login form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.login label {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.login input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem;
+  color: #f5f2e8;
+  font: inherit;
+  background: #1d2523;
+  border: 1px solid #39433f;
+  border-radius: 0.75rem;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box input {
+  padding-right: 3rem;
+}
+
+.password-box button {
+  position: absolute;
+  top: 50%;
+  right: 0.75rem;
+  transform: translateY(-50%);
+  display: flex;
+  padding: 0;
+  color: #9ca8a3;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.login-forgot {
+  align-self: flex-end;
+}
+
+.login-error {
+  margin: 0;
+  color: #ff7f6e;
+  font-size: 0.85rem;
+}
+
+.login-submit {
+  margin-top: 0.75rem;
+  padding: 0.8rem;
+  color: #1d2523;
+  font: inherit;
+  font-weight: 700;
+  background: #ffd84d;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.login-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.login-signup {
+  margin-bottom: 0;
+  color: #9ca8a3;
+  font-size: 0.85rem;
+  text-align: center;
+}
