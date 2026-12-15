@@ -1,6 +1,7 @@
 import io
 import sqlite3
 import uuid
+import os
 from contextlib import closing
 from pathlib import Path
 from typing import Literal
@@ -9,14 +10,14 @@ from fastapi import FastAPI, File, Form, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from PIL import Image, ImageOps
 
-from matcher import embed_photo, embed_text, match_score
+from matcher import embed_photo, embed_text, scores
 
 BASE = Path(__file__).parent
-UPLOADS = BASE / "uploads"
-DB = BASE / "refind.db"
+DATA = Path(os.getenv("DATA_DIR", BASE))
+UPLOADS = DATA / "uploads"
+DB = DATA / "refind.db"
 MAX_BYTES = 5 * 1024 * 1024  # 5 MB
-UPLOADS.mkdir(exist_ok=True)
-
+UPLOADS.mkdir(parents=True, exist_ok=True)
 
 def run(sql, args=()):
     with closing(sqlite3.connect(DB)) as con, con:
@@ -83,10 +84,15 @@ def get_matches(item_id: int, limit: int = Query(5, ge=1, le=20)):
     opposite = "found" if item["kind"] == "lost" else "lost"
     others, _ = run("SELECT * FROM items WHERE kind = ?", (opposite,))
 
-    matches = [
-        {"id": o["id"], "text": o["text"],
-         "score": round(match_score(item, dict(o)), 3)}
-        for o in others
-    ]
+    matches = []
+    for o in others:
+        text, photo, final = scores(item, dict(o))
+        matches.append({
+            "id": o["id"],
+            "text": o["text"],
+            "text_score": round(text, 3),
+            "photo_score": None if photo is None else round(photo, 3),
+            "score": round(final, 3),
+        })
     matches.sort(key=lambda m: m["score"], reverse=True)
     return matches[:limit]

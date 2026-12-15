@@ -1,0 +1,6 @@
+sentence-transformers
+pillow
+rapidfuzz
+fastapi
+uvicorn[standard]
+python-multipart

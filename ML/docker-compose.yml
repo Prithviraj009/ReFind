@@ -1,0 +1,18 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: refind
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: refind
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U refind -d refind"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  pgdata:

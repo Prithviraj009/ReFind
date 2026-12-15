@@ -1,0 +1,5 @@
+.venv
+uploads
+refind.db
+__pycache__
+*.jpg
